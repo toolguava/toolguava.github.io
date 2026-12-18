@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Format JSON and Find Syntax Errors | ToolGuava Guides</title>
+<meta name="description" content="Pretty-print or minify JSON and find the exact line and column of a syntax error, such as a trailing comma or single quotes.">
+<style>body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 16px;line-height:1.65;color:#1a1a1a}a{color:#0a7d4f}h1{line-height:1.25}li{margin:4px 0}footer{margin-top:40px;font-size:.9em;color:#555}</style>
+</head>
+<body>
+<h1>How to format JSON and find the error that breaks it</h1>
+<p>JSON from an API often arrives as one long line, and a hand-edited config file can break because of a single character. A formatter makes the data readable and points to the problem.</p>
+<h2>The usual mistakes</h2>
+<ul>
+<li><strong>Trailing comma</strong> after the last item in an object or array.</li>
+<li><strong>Single quotes</strong> around strings or keys. JSON needs double quotes.</li>
+<li><strong>Unescaped control characters</strong>, such as a raw tab or line break inside a string.</li>
+<li><strong>Comments</strong>. Standard JSON (RFC 8259) has none.</li>
+</ul>
+<h2>Steps</h2>
+<ol>
+<li>Paste your JSON into the free <a href="https://toolguava.com/tools/json-formatter/">JSON Formatter</a>.</li>
+<li>Choose 2 spaces, 4 spaces or tabs, and tick "Sort keys" if you want keys in alphabetical order. Sorted keys make two files with the same data produce the same output, which keeps diffs clean.</li>
+<li>Press "Format" to make it readable, "Minify" for the smallest output, or "Validate" to check it.</li>
+<li>If there is an error, the message names the line and column; "Jump to error" puts the cursor there.</li>
+</ol>
+<p>The parser runs in your browser, so API keys and customer records you paste are not uploaded.</p>
+<h2>Related developer tools</h2>
+<ul>
+<li><a href="https://toolguava.com/tools/json-to-csv/">JSON to CSV</a> and <a href="https://toolguava.com/tools/csv-to-json/">CSV to JSON</a></li>
+<li><a href="https://toolguava.com/tools/jwt-decoder/">JWT Decoder</a> and <a href="https://toolguava.com/tools/regex-tester/">Regex Tester</a></li>
+</ul>
+<footer><p><a href="./">More ToolGuava guides</a> · Made by <a href="https://toolguava.com/">ToolGuava</a>, free online tools that run in your browser.</p></footer>
+</body>
+</html>
