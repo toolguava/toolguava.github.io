@@ -5,10 +5,39 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How to Compress Images for a Website or Upload Form | ToolGuava Guides</title>
 <meta name="description" content="Make JPG, PNG and WebP images smaller without visible loss: which quality to pick, when to use WebP, and why resizing matters most.">
-<style>body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 16px;line-height:1.65;color:#1a1a1a}a{color:#0a7d4f}h1{line-height:1.25}li{margin:4px 0}footer{margin-top:40px;font-size:.9em;color:#555}</style>
+<link rel="icon" href="https://toolguava.com/favicon.svg" type="image/svg+xml">
+<style>*{box-sizing:border-box}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:#18181b;background:#fff;-webkit-font-smoothing:antialiased;line-height:1.65}
+a{color:#b45309;text-decoration:underline;text-underline-offset:2px}a:hover{color:#92400e}
+header.top{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid #e4e4e7}
+header.top .in{max-width:1100px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:28px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:800;font-size:19px;color:#0b0b0c;text-decoration:none;letter-spacing:-.02em}
+nav a{color:#3f3f46;text-decoration:none;font-size:15px;margin-right:18px}nav a:hover{color:#0b0b0c}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+.crumbs{font-size:14px;color:#71717a;margin-bottom:14px}.crumbs a{color:#71717a;text-decoration:none}
+.hero{border:1px solid #e4e4e7;border-radius:24px;padding:34px 34px 30px;background:linear-gradient(135deg,#fffbeb 0%,#fff 45%,#f8fafc 100%)}
+.pill{display:inline-block;font-size:13px;font-weight:600;padding:3px 12px;border-radius:999px;background:#fef3c7;color:#b45309}
+.hero h1{font-size:40px;line-height:1.12;font-weight:800;letter-spacing:-.025em;margin:14px 0 10px;color:#0b0b0c}
+.hero p.lead{font-size:19px;color:#52525b;margin:0 0 16px}
+.ok{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:600;color:#047857;background:#ecfdf5;border-radius:999px;padding:4px 12px}
+.cta{display:inline-block;margin-top:18px;background:#18181b;color:#fff!important;text-decoration:none;font-weight:600;border-radius:10px;padding:11px 20px}.cta:hover{background:#3f3f46}
+article{margin-top:30px;font-size:17.5px;color:#27272a}
+article h2{font-size:24px;font-weight:800;letter-spacing:-.015em;color:#0b0b0c;margin:34px 0 8px}
+article ol,article ul{padding-left:22px}article li{margin:7px 0}
+article>p:first-child{font-size:18.5px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin-top:14px;padding:0;list-style:none}
+.card{display:block;border:1px solid #e4e4e7;border-radius:16px;padding:18px;text-decoration:none;color:#18181b;box-shadow:0 1px 2px rgba(0,0,0,.04);transition:box-shadow .15s,transform .15s;background:#fff}
+.card:hover{box-shadow:0 8px 24px rgba(0,0,0,.08);transform:translateY(-2px);color:#18181b}
+.card b{display:block;font-size:18px;font-weight:700;margin-top:10px}.card span{font-size:15px;color:#52525b}
+.ic{width:40px;height:40px;border-radius:11px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:15px}
+footer{border-top:1px solid #e4e4e7;margin-top:40px}footer .in{max-width:1100px;margin:0 auto;padding:22px 20px;font-size:14px;color:#71717a;display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}footer a{color:#52525b}
+@media(max-width:640px){.hero{padding:24px 20px}.hero h1{font-size:30px}nav{display:none}}</style>
 </head>
 <body>
-<h1>How to compress images for a website or an upload form</h1>
+<header class="top"><div class="in"><a class="brand" href="https://toolguava.com/"><svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="13" height="13" rx="3.5" fill="#3b82f6"/><rect x="17" y="2" width="13" height="13" rx="3.5" fill="#10b981"/><rect x="2" y="17" width="13" height="13" rx="3.5" fill="#f59e0b"/><rect x="17" y="17" width="13" height="13" rx="3.5" fill="#f43f5e"/><circle cx="23.5" cy="23.5" r="4.2" fill="#ffe4e6"/><circle cx="22.2" cy="22.5" r=".85" fill="#9f1239"/><circle cx="24.9" cy="22.7" r=".85" fill="#9f1239"/><circle cx="23.5" cy="25" r=".85" fill="#9f1239"/></svg>ToolGuava</a><nav><a href="https://toolguava.com/tools/">All tools</a><a href="./">Guides</a></nav></div></header>
+<main class="wrap">
+<div class="crumbs"><a href="https://toolguava.com/">Home</a> / <a href="./">Guides</a> / Image Tools</div>
+<section class="hero"><span class="pill">Image Tools</span><h1>How to compress images for a website or an upload form</h1><p class="lead">Smaller JPG, PNG and WebP files with no visible loss, without uploading them.</p><span class="ok">&#10003; Runs in your browser. Nothing is uploaded.</span><br><a class="cta" href="https://toolguava.com/tools/image-compressor/">Open Image Compressor &rarr;</a></section>
+<article>
 <p>Large images slow down pages, bounce back from email servers and get rejected by forms with a size limit. The good news is that most photos can lose more than half their size with no change you can see.</p>
 <h2>The three settings that matter</h2>
 <ul>
@@ -30,6 +59,8 @@
 <li><a href="https://toolguava.com/tools/resize-image/">Resize Image</a> for exact pixel sizes.</li>
 <li><a href="https://toolguava.com/tools/png-to-webp/">PNG to WebP</a> and <a href="https://toolguava.com/tools/webp-to-jpg/">WebP to JPG</a> for format changes.</li>
 </ul>
-<footer><p><a href="./">More ToolGuava guides</a> · Made by <a href="https://toolguava.com/">ToolGuava</a>, free online tools that run in your browser.</p></footer>
+</article>
+</main>
+<footer><div class="in"><span>Free online tools that run in your browser. No sign-up, no uploads.</span><span><a href="./">All guides</a> · <a href="https://toolguava.com/">toolguava.com</a></span></div></footer>
 </body>
 </html>
